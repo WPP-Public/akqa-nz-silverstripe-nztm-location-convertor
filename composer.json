@@ -1,18 +1,12 @@
 {
   "name": "heyday/silverstripe-nztm-location-convertor",
-  "type": "silverstripe-module",
+  "type": "silverstripe-vendormodule",
   "autoload": {
     "psr-4": {
       "Heyday\\NZTMLocationConvertor\\": "code/"
     }
   },
   "description": "SilverStripe module to convert NZ Transverse Mercator geo locations to latitude longitude",
-  "authors": [
-    {
-      "name": "Tim Higgs",
-      "email": "tim.higgs@heyday.co.nz"
-    }
-  ],
   "require": {
     "composer/installers": "~2.0"
   },
